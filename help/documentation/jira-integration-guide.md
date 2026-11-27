@@ -250,7 +250,7 @@ Use um tíquete de problema único quando uma correção precisar de seu própri
    ![Oportunidade de texto alternativo ausente com uma imagem selecionada e a ação Criar tíquete disponível](./assets/jira-integration/alt-text-select-issue.png){align="center"}
 
 1. Selecione **Criar tíquete**.
-1. Na caixa de diálogo **Criar tíquete Jira**, mantenha o **Nome do tíquete** preenchido previamente, como `[ASO] Missing alt text – found on https://www.adobe.com/products/photoshop/generative-fill.html`, ou edite-o.
+1. Na caixa de diálogo **Criar tíquete Jira**, mantenha o **Nome do tíquete** preenchido previamente, como `[ASO] Missing alt text – found on https://www.adobe.com/br/products/photoshop/generative-fill.html`, ou edite-o.
 1. Revise o **Nome do Problema** e a **Descrição do Problema**. A descrição lista a **URL da Página**, a **URL da Imagem** e o **texto alternativo sugerido**.
 
    ![Caixa de diálogo Criar tíquete Jira para texto alternativo ausente mostrando o nome do tíquete, o projeto, o tipo de problema e um bloco de problemas](./assets/jira-integration/alt-text-dialog.png){align="center"}
@@ -261,15 +261,15 @@ O tíquete Jira lista a página afetada, seguido pelo problema:
 
 ```markdown
 **Affected pages:**
-- https://www.adobe.com/products/photoshop/generative-fill.html
+- https://www.adobe.com/br/products/photoshop/generative-fill.html
 
 ---
 
-**[ASO] Missing alt text – found on https://www.adobe.com/products/photoshop/generative-fill.html**
+**[ASO] Missing alt text – found on https://www.adobe.com/br/products/photoshop/generative-fill.html**
 
-**Page URL:** https://www.adobe.com/products/photoshop/generative-fill.html
+**Page URL:** https://www.adobe.com/br/products/photoshop/generative-fill.html
 
-**Image URL:** https://www.adobe.com/cc-shared/fragments/products/photoshop/generative-fill/personalization/media_1986ceaab1420f3df0c4ff92b962e01bd402c0d53.jpg?width=750&format=jpg&optimize=medium
+**Image URL:** https://www.adobe.com/br/cc-shared/fragments/products/photoshop/generative-fill/personalization/media_1986ceaab1420f3df0c4ff92b962e01bd402c0d53.jpg?width=750&format=jpg&optimize=medium
 
 **Suggested alt text:** Photoshop Generate Similar displays three variations of a red-and-green tomato on a plate.
 ```
@@ -303,7 +303,7 @@ O Sites Optimizer cria um tíquete. Ela lista as páginas de referência, seguid
 
 **Broken target URL:** https://www.adobe.com/support/flash/how/subjects/jpdemo/
 
-**Suggested redirect:** https://www.adobe.com/support/flash/
+**Suggested redirect:** https://www.adobe.com/br/support/flash/
 
 ---
 
@@ -311,7 +311,7 @@ O Sites Optimizer cria um tíquete. Ela lista as páginas de referência, seguid
 
 **Broken target URL:** https://www.adobe.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash&P5_Language=English
 
-**Suggested redirect:** https://www.adobe.com/shockwave/download/
+**Suggested redirect:** https://www.adobe.com/br/shockwave/download/
 ```
 
 ![Tíquete Jira criado a partir de dois backlinks quebrados mostrando as páginas de referência e uma seção para cada backlink](./assets/jira-integration/broken-backlinks-jira-ticket.png){align="center"}

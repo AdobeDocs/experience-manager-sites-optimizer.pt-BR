@@ -124,7 +124,7 @@ Cabeçalhos, títulos e descrições claros podem facilitar a compreensão do as
 
 ### Documentação relacionada
 
-- [Introdução ao Adobe Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-- [Oportunidade de metadados inválidos ou ausentes](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+- [Introdução ao Adobe Sites Optimizer](https://experienceleague.adobe.com/pt-br/docs/experience-manager-sites-optimizer/content/documentation/basics)
+- [Oportunidade de metadados inválidos ou ausentes](https://experienceleague.adobe.com/pt-br/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 - [Como o Google gera links de título](https://developers.google.com/search/docs/appearance/title-link)
 - [Como o Google gera trechos de pesquisa](https://developers.google.com/search/docs/appearance/snippet)

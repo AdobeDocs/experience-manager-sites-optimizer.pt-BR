@@ -1,17 +1,17 @@
 ---
-title: Rastreamento de Impacto de Clusters de Palavra-chave
-description: Saiba como rastrear alterações de desempenho em grupos de palavras-chave relacionadas e interpretar seu impacto.
+title: 'Correção automática na Source: Revisar e aplicar as otimizações'
+description: Explique o que significa corrigir na origem e demonstre o processo de revisão e aplicação de uma oportunidade com suporte.
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '115'
+source-wordcount: '131'
 ht-degree: 2%
 ---
-# Rastreamento de Impacto de Clusters de Palavra-chave
+# Correção automática na Source: Revisar e aplicar as otimizações
 
 [!BADGE Em breve]{type=Informative tooltip="Esta lição está chegando em breve. Verifique novamente se há atualizações."}
 
@@ -24,8 +24,8 @@ Esta lição aborda a oportunidade, demonstra o fluxo de trabalho compatível no
 
 ## O que você aprenderá
 
-* Saiba como rastrear alterações de desempenho em grupos de palavras-chave relacionadas e interpretar seu impacto.
+* Explique o que significa corrigir na origem e demonstre o processo de revisão e aplicação de uma oportunidade com suporte.
 
-![Vídeo em breve: Acompanhamento de Impacto de Clusters de Palavras-chave](../assets/coming-soon.png)
+![Vídeo em breve: Autofix no Source: revise e aplique suas otimizações](../assets/coming-soon.png)
 
 Para obter instruções e requisitos detalhados, consulte a [documentação do Sites Optimizer](../../documentation/overview.md).

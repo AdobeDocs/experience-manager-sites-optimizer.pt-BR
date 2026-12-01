@@ -1,17 +1,17 @@
 ---
-title: Como entender seu relatório pago
-description: Analise o Relatório pago da ASO, interprete seus resultados e identifique prioridades acionáveis de otimização de sites.
+title: 'Texto alternativo da imagem: revise e melhore suas descrições'
+description: Explique a finalidade do texto alternativo e demonstre como revisar sugestões para obter descrições de imagem mais úteis.
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '113'
+source-wordcount: '131'
 ht-degree: 2%
 ---
-# Como entender seu relatório pago
+# Texto alternativo da imagem: revise e melhore suas descrições
 
 [!BADGE Em breve]{type=Informative tooltip="Esta lição está chegando em breve. Verifique novamente se há atualizações."}
 
@@ -24,8 +24,8 @@ Esta lição aborda a oportunidade, demonstra o fluxo de trabalho compatível no
 
 ## O que você aprenderá
 
-* Analise o Relatório pago da ASO, interprete seus resultados e identifique prioridades acionáveis de otimização de sites.
+* Explique a finalidade do texto alternativo e demonstre como revisar sugestões para obter descrições de imagem mais úteis.
 
-![Vídeo em breve: Noções Básicas sobre seu Relatório Pago](../assets/coming-soon.png)
+![Vídeo em breve: Texto Alternativo da Imagem: Revise e Melhore suas Descrições](../assets/coming-soon.png)
 
 Para obter instruções e requisitos detalhados, consulte a [documentação do Sites Optimizer](../../documentation/overview.md).

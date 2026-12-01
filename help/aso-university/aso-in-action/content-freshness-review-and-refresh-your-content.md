@@ -1,17 +1,17 @@
 ---
-title: 'Correção automática na Source: como o ASO corrige problemas no conteúdo do Source de seu site'
-description: Saiba o que significa corrigir na origem e veja como revisar e aplicar uma correção para uma oportunidade compatível.
+title: 'Atualização do conteúdo: revisar e atualizar seu conteúdo'
+description: Explique o que torna o conteúdo desatualizado e como o Adobe Sites Optimizer pode ajudar os clientes a identificar páginas que podem precisar de atenção.
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '147'
+source-wordcount: '132'
 ht-degree: 2%
 ---
-# Correção automática na Source: como o ASO corrige problemas no conteúdo do Source de seu site
+# Atualização do conteúdo: revisar e atualizar seu conteúdo
 
 [!BADGE Em breve]{type=Informative tooltip="Esta lição está chegando em breve. Verifique novamente se há atualizações."}
 
@@ -24,8 +24,8 @@ Esta lição aborda a oportunidade, demonstra o fluxo de trabalho compatível no
 
 ## O que você aprenderá
 
-* Saiba o que significa corrigir na origem e veja como revisar e aplicar uma correção para uma oportunidade compatível.
+* Explique o que torna o conteúdo desatualizado e como o Adobe Sites Optimizer pode ajudar os clientes a identificar páginas que podem precisar de atenção.
 
-![Vídeo em breve: Autofix no Source: como o ASO corrige problemas no conteúdo do Source do seu site](../assets/coming-soon.png)
+![Vídeo em breve: Atualização de Conteúdo: Revise e Atualize seu Conteúdo](../assets/coming-soon.png)
 
 Para obter instruções e requisitos detalhados, consulte a [documentação do Sites Optimizer](../../documentation/overview.md).

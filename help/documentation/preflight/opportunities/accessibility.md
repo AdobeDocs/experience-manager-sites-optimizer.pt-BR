@@ -5,15 +5,19 @@ badgePreflightAccessibility: label="Comprovação - Acessibilidade" type="Cautio
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: a5675957ff4ff7d7097d4c301c991a529fb43010
 workflow-type: tm+mt
-source-wordcount: '198'
-ht-degree: 0%
+source-wordcount: '190'
+ht-degree: 30%
 ---
 # Comprovação - Auditorias de acessibilidade
 
-![Auditorias de acessibilidade no painel de resultados de Comprovação](./assets/accessibility/hero.png){align="center"}
+![Auditorias de categoria de acessibilidade no painel de resultados Comprovação](./assets/accessibility/hero.png){align="center"}
 
-A auditoria **Acessibilidade** na Comprovação avalia a página em relação às Diretrizes de Acessibilidade de Conteúdo da Web (WCAG) para ajudar a garantir que a página possa ser usada por todos, incluindo pessoas com deficiência. Quando você executa uma auditoria de Comprovação, ela avalia a página em relação a esses padrões de acessibilidade e agrupa os problemas encontrados em oportunidades que você pode revisar e resolver antes de publicar. Para obter mais informações sobre as verificações de acessibilidade e as diretrizes por elas abordadas, consulte [Problemas de acessibilidade](/help/documentation/opportunities/accessibility-issues.md).
+A categoria **Acessibilidade** nos grupos de comprovação de oportunidades que verifica se sua página está de acordo com as necessidades das pessoas com deficiência, e se elas seguem as [Diretrizes de Acessibilidade de Conteúdo da Web (WCAG)](https://www.w3.org/TR/WCAG21/). Ao avaliar o quão bem sua página está em conformidade com a WCAG, você ajuda a criar uma experiência online inclusiva. Por sua vez, isso permite que indivíduos com deficiências visuais, auditivas, cognitivas e motoras naveguem, interajam e beneficiem-se do seu conteúdo. Além de ser essencial por motivos éticos, essa funcionalidade também promove a conformidade com os requisitos legais, melhora a SEO e pode aumentar o alcance do público-alvo, melhorando a experiência do usuário e o desempenho empresarial.
 
-No painel de resultados, expanda a categoria **Acessibilidade** para ver se a auditoria foi aprovada e o número de oportunidades encontradas. Selecione a auditoria para abrir sua página de detalhes e trabalhar pelas oportunidades. Cada oportunidade descreve o problema de acessibilidade e a regra WCAG e o nível de conformidade relacionados, juntamente com o elemento afetado na página. Quando o elemento tem texto legível, a comprovação mostra esse texto para que você possa reconhecer o elemento mais facilmente; caso contrário, mostra o seletor de CSS do elemento. Para saber como interpretar resultados e resolver oportunidades, consulte [Resultados de auditoria em Comprovação](../audit-results.md).
+No painel de resultados, expanda a categoria **Acessibilidade** para ver as auditorias, se elas foram aprovadas e o número de oportunidades encontradas. Para saber como interpretar resultados e resolver oportunidades, consulte [Resultados de auditoria em Comprovação](../audit-results.md).
+
+A categoria Acessibilidade inclui a seguinte auditoria:
+
+* [Texto alternativo](./accessibility/alt-text.md) - Revisa o texto alternativo para imagens na página.

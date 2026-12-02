@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 99cab67b45300bb89cec79e714761e67e19bc2dc
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '1708'
+source-wordcount: '1713'
 ht-degree: 1%
 ---
 # Gerenciar permissões do usuário
@@ -71,7 +71,7 @@ Cada recurso controla um tipo de ação. Elas são independentes — por exemplo
 | Exibir | Veja os dados do site — oportunidades, sugestões, correções, relatórios e configuração — sem alterar nada. | Qualquer alteração. |
 | Editar | Crie e altere oportunidades e sugestões (o que deve mudar). | Publicar alterações, alterar configurações ou gerenciar usuários. |
 | Implantar | Publique correções em tempo real no site e reverta-as. | Gerenciamento de usuários. |
-| Configurar | Altere as configurações e conexões do site. | Publicar correções ou gerenciar usuários. |
+| Configurar | Altere as configurações e conexões do site, incluindo suas [configurações de auditoria de Comprovação](./preflight/audit-settings.md). | Publicar correções ou gerenciar usuários. |
 | Gerenciar usuários | Conceder ou revogar o acesso de outros membros ao site. | Gerenciar um site ao qual a pessoa ainda não tem acesso. |
 
 >[!NOTE]
@@ -110,7 +110,7 @@ Um membro é uma pessoa ou um grupo de usuários.
 
 1. Abra a guia **Permissões** (o ícone de bloqueio na navegação à esquerda) e selecione o site.
 1. Clique em **Adicionar membros**.
-1. Em **Pessoas e grupos**, pesquise por pessoas por nome ou email ou por grupos de usuários por nome. Selecione uma ou mais pessoas ou grupos — os grupos são marcados com um rótulo de **Grupo**.
+1. Em **Pessoas e grupos**, pesquise por pessoas por nome ou email ou por grupos de usuários por nome. Select uma ou mais pessoas ou grupos — os grupos são marcados com um rótulo de **Grupo**.
 1. Escolha o(s) **tipo(s) de oportunidade** aos quais o acesso se aplica (ou **Todos**) e selecione os recursos a serem concedidos.
 1. Clique em **Adicionar**.
 

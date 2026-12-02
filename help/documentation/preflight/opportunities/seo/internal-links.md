@@ -5,9 +5,9 @@ badgePreflightSEO: label="Comprovação - SEO" type="Caution" url="../seo.md" to
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '1043'
+source-wordcount: '1406'
 ht-degree: 0%
 ---
 # Comprovação - Auditoria de links internos
@@ -30,6 +30,17 @@ A auditoria relata uma oportunidade para cada link interno que tem um dos seguin
 
 Um link que é resolvido com sucesso não é sinalizado, mesmo quando tem vários redirecionamentos no caminho. Nenhum é um link que redireciona para um site diferente, porque não é mais um link interno.
 
+## Quais links são verificados
+
+Um link é interno quando seu host é o host da página que você está editando. O host é o nome do domínio mais qualquer porta não padrão. Os links para qualquer outro host, incluindo um subdomínio de seu site, são externos. A auditoria [Links Externos](./external-links.md) verifica-os.
+
+Ao editar uma página em uma instância de autor, um link com uma URL completa para o site publicado, como o `https://www.example.com/en/page.html`, tem um host diferente. A auditoria de Links externos a verifica.
+
+A auditoria ignora dois tipos de links:
+
+* Links de navegação do site, a menos que você os inclua. Consulte [Incluir links de navegação do site](#include-site-navigation-links).
+* Links que correspondem a uma entrada em **URLs a serem ignorados**. Consulte [Ignorar URLs específicas](#ignore-specific-urls).
+
 ## Como os links são verificados
 
 A auditoria verifica os links da sua sessão de criação, para que eles sejam exibidos da maneira que você está conectado. Uma página que existe somente na instância do autor é resolvida corretamente em vez de parecer corrompida. Como o site está em execução e você está conectado, um erro como `Status 403` ou `Status 500` aponta para um problema com a página vinculada.
@@ -48,11 +59,11 @@ Um link conta como navegação se o próprio link ou qualquer ancestral for um e
 
 Para incluir links de navegação na próxima execução de auditoria:
 
-1. Antes de iniciar uma auditoria ou depois que uma execução terminar, abra **Configurações** (o ícone de engrenagem) no cabeçalho Comprovação. Se o ícone de engrenagem não estiver visível, abra **Mais ações** (**...**) e selecione **Configurações**.
-1. Selecione **Mostrar links de navegação do site**.
-1. Selecione **Analisar página** para iniciar uma execução ou **Reanalisar** se os resultados já estiverem exibidos.
+1. Antes de iniciar uma auditoria ou após a conclusão de uma execução, abra **Opções** (o ícone de controles deslizantes) no cabeçalho Comprovação. Se o ícone de controles deslizantes não estiver visível, abra **Mais ações** (**...**) e selecione **Opções**.
+1. Select **Mostrar links de navegação do site**.
+1. Select **Analisar página** para iniciar uma execução ou **Reanalisar** se os resultados já estiverem exibidos.
 
-![O menu Configurações de Comprovação com a opção Mostrar links de navegação do site](./assets/internal-links/settings-menu.png){align="center"}
+![O menu Opções de Comprovação com a opção Mostrar links de navegação do site](./assets/internal-links/options-menu.png){align="center"}
 
 **Mostrar links de navegação do site** controla quais links são verificados pela auditoria, e não apenas quais resultados são exibidos.
 
@@ -61,6 +72,23 @@ A alteração da configuração não inicia uma auditoria nem altera os resultad
 A comprovação salva a configuração no navegador e a retém depois que você sai. Guias no mesmo site compartilham a configuração. Para ignorar os links de navegação novamente, desmarque **Mostrar links de navegação do site** antes da próxima execução.
 
 A configuração não está disponível durante a execução de auditorias.
+
+## Ignorar URLs específicos
+
+Alguns links funcionam, mas a auditoria os relata de qualquer maneira. Por exemplo, um link com um fragmento manipulado pelo JavaScript, como uma rota em um aplicativo de página única, pode ser relatado como um **Fragmento ausente**. Para interromper o relatório desses links, adicione-os a **URLs a serem ignorados** nas [configurações de auditoria de simulação](../../audit-settings.md#internal-links-urls-to-ignore). A auditoria não verifica, conta ou relata um link que corresponda a uma entrada.
+
+Você pode definir **URLs a serem ignoradas** para um site ou para toda a sua organização, se você tiver permissão. Em resumo:
+
+* Insira o caminho ao qual a página está vinculada. Em um site do AEM, esse é o caminho do conteúdo, por exemplo `/content/site/en/page.html`. Em um site do Editor Universal com Edge Delivery Services, é o caminho do site, por exemplo `/en/page`.
+* A correspondência é exata e diferencia maiúsculas de minúsculas. Não há suporte para curingas.
+* A sequência de consulta e a barra à direita são ignoradas.
+* Uma entrada sem um fragmento ignora cada link para essa página. Uma entrada com um fragmento, como `/page#pricing`, ignora somente links com exatamente esse fragmento.
+
+A auditoria de Links internos verifica apenas os links para o host da página que você está editando. Para interromper a verificação de links para outro site, adicione seu domínio a **Domínios a serem ignorados** para a auditoria de [Links Externos](./external-links.md).
+
+Para todas as regras, consulte [Links Internos: URLs a serem ignoradas](../../audit-settings.md#internal-links-urls-to-ignore). As configurações se aplicam à próxima execução de Comprovação.
+
+Para abrir essas configurações em Comprovação, selecione **Configurações de links internos** (o ícone de engrenagem) no final do título de auditoria na página de detalhes. Eles abrem em uma nova guia do navegador.
 
 ## Filtrar os resultados
 
@@ -74,9 +102,9 @@ Na página de detalhes, use o filtro ao lado do cabeçalho **Instâncias** para 
 
 Um link `http://` inseguro cuja versão `https://` está quebrada tem duas oportunidades no mesmo cartão. **Quebrado** mostra somente a oportunidade de link quebrado, e **Precisa de verificação** mostra somente a oportunidade de link inseguro. Para obter mais informações, consulte [Instâncias de filtro](../../audit-results.md#filter-instances).
 
-## Limitações conhecidas
+## Onde a auditoria é executada
 
-A auditoria é executada no Editor de páginas do AEM Sites, no Adobe Managed Services (AMS) e na criação baseada em documentos por meio da Sidekick. No momento, ela não está disponível no Editor universal.
+A auditoria é executada no Editor de páginas do AEM Sites, no Editor universal, no Adobe Managed Services (AMS) e na criação baseada em documentos por meio da Sidekick.
 
 ## Como resolver
 

@@ -5,9 +5,9 @@ badgePreflightSEO: label="Comprovação - SEO" type="Caution" url="./seo.md" too
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '206'
+source-wordcount: '228'
 ht-degree: 0%
 ---
 # Comprovação - Auditorias de SEO
@@ -16,7 +16,7 @@ ht-degree: 0%
 
 A categoria **SEO** em Comprovação agrupa as auditorias que avaliam como uma página é otimizada para mecanismos de pesquisa. Quando você executa uma auditoria de Comprovação, essas auditorias avaliam os metadados da página, a estrutura do cabeçalho, os links e o conteúdo, além das oportunidades de superfície que você pode revisar e resolver antes de publicar.
 
-No painel de resultados, expanda a categoria **SEO** para ver cada auditoria, se ela foi aprovada e o número de oportunidades encontradas. Selecione uma auditoria para abrir sua página de detalhes e trabalhar pelas oportunidades. Para saber como interpretar resultados e resolver oportunidades, consulte [Resultados de auditoria em Comprovação](../audit-results.md).
+No painel de resultados, expanda a categoria **SEO** para ver cada auditoria, se ela foi aprovada e o número de oportunidades encontradas. A Select fez uma auditoria para abrir sua página de detalhes e trabalhar nas oportunidades. Para saber como interpretar resultados e resolver oportunidades, consulte [Resultados de auditoria em Comprovação](../audit-results.md).
 
 A categoria de SEO inclui as seguintes auditorias:
 
@@ -27,3 +27,5 @@ A categoria de SEO inclui as seguintes auditorias:
 * [Canônico](./seo/canonical.md) - Revisa o link canônico da página.
 * [Tamanho do corpo](./seo/body-size.md) - Revisa a quantidade de conteúdo do corpo na página.
 * [Lorem ipsum](./seo/lorem-ipsum.md) - Detecta o texto de espaço reservado deixado no conteúdo.
+
+Algumas dessas auditorias têm configurações que você pode alterar para o seu site, como links a serem ignorados. Consulte [Configurações de auditoria de comprovação](../audit-settings.md).

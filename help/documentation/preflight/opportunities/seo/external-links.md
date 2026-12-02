@@ -5,9 +5,9 @@ badgePreflightSEO: label="Comprovação - SEO" type="Caution" url="../seo.md" to
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '1117'
+source-wordcount: '1256'
 ht-degree: 0%
 ---
 # Comprovação - Auditoria de links externos
@@ -48,11 +48,19 @@ Um link pode ser inseguro e quebrado, ou inseguro e não verificado, caso em que
 
 ## Quais links são verificados
 
-Todos os links externos na página são verificados. Um link externo é qualquer link cujo host seja diferente da página que você está editando. O host é o nome de domínio mais qualquer porta não padrão, como `:8443`. Os subdomínios contam como hosts diferentes, portanto, `blog.example.com` e `example.com` são ambos externos a `www.example.com`. Os links para o mesmo host, incluindo os links do `http://` para o seu próprio site, são cobertos pela auditoria de [Links Internos](./internal-links.md). Os links na navegação do site são sempre incluídos, porque a configuração **Mostrar links de navegação do site** se aplica somente à auditoria de Links Internos. Links como `mailto:`, `tel:` e `javascript:` são ignorados.
+Todos os links externos na página são verificados, exceto os links para um domínio em [Domínios a serem ignorados](#ignore-specific-domains). Um link externo é qualquer link cujo host seja diferente da página que você está editando. O host é o nome de domínio mais qualquer porta não padrão, como `:8443`. Os subdomínios contam como hosts diferentes, portanto, `blog.example.com` e `example.com` são ambos externos a `www.example.com`. Os links para o mesmo host, incluindo os links do `http://` para o seu próprio site, são cobertos pela auditoria de [Links Internos](./internal-links.md). Os links na navegação do site são sempre incluídos, porque a configuração **Mostrar links de navegação do site** se aplica somente à auditoria de Links Internos. Links como `mailto:`, `tel:` e `javascript:` são ignorados.
 
 Cada link é relatado uma vez, mesmo que apareça várias vezes na página ou com âncoras diferentes, como `#pricing` e `#features`. A oportunidade destaca o primeiro lugar em que o link é exibido.
 
 Os links que o verificador de links do AEM já marcou como inválidos são incluídos na auditoria, mesmo que o editor remova o link clicável da página. Elas são verificadas novamente, em vez de assumidas como confiáveis, para que um link que começou a funcionar desde então não seja relatado.
+
+## Ignorar domínios específicos
+
+Para interromper a verificação de links para um domínio, adicione o domínio a **Domínios a serem ignorados** nas [Configurações de auditoria de simulação](../../audit-settings.md#external-links-domains-to-ignore). Os links para um domínio ignorado e seus subdomínios não são verificados e não são relatados. Por exemplo, `example.com` também ignora `www.example.com` e `blog.example.com`.
+
+Você pode definir **Domínios para ignorar** para um site ou para toda a sua organização, se tiver permissão. Insira apenas um nome de domínio, como `example.com`, sem `https://`, um caminho, uma porta, espaços ou curingas. Insira um nome de domínio internacionalizado em sua forma `xn--` (punycode). Cada lista pode ter até 200 domínios. As configurações se aplicam à próxima execução de Comprovação.
+
+Para abrir essas configurações em Comprovação, selecione **Configurações de Links Externos** (o ícone de engrenagem) no final do título de auditoria na página de detalhes. Eles abrem em uma nova guia do navegador.
 
 ## Filtrar os resultados
 
@@ -70,7 +78,7 @@ Se um link tiver mais de uma oportunidade, como um link inseguro que também foi
 
 * **Endereços privados:** links para endereços de rede privados ou internos, como um site de intranet, não são verificados e não são relatados.
 * **Limites de tempo:** cada link tem seu próprio limite de tempo, portanto, um site lento não impede que outros links sejam verificados. Cada link na página obtém um resultado. Um link que não responde a tempo, mesmo após uma nova tentativa, é relatado como **Link não verificado** em vez de interrompido.
-* **Domínios excluídos:** a configuração do site pode excluir domínios específicos da verificação. Os links para um domínio excluído ou para qualquer um de seus subdomínios não são verificados e não são relatados.
+* **Domínios excluídos:** links para um domínio em **Domínios a serem ignorados** ou para qualquer um de seus subdomínios não são verificados e não são relatados. Consulte [Ignorar domínios específicos](#ignore-specific-domains).
 * **Modo de exibição do lado do servidor:** A comprovação verifica os links externos dos servidores da Adobe em vez de verificar no navegador. Um site que se comporta de forma diferente com base na localização, logon ou detecção de bot pode retornar um resultado diferente do que você vê no navegador. Esses links geralmente são relatados como **Link não verificado** em vez de corrompidos.
 
 ## Como resolver

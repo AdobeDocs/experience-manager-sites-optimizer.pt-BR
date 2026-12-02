@@ -8,10 +8,10 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: c372679073253df686a77daccb6cb548622181f5
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '749'
-ht-degree: 100%
+source-wordcount: '796'
+ht-degree: 94%
 ---
 # Configurações do Sites Optimizer
 
@@ -153,4 +153,8 @@ Clique em **Validar conexão** para confirmar o acesso e em **Salvar**.
 4. Desmarque **Notificar pessoas** e clique em **Compartilhar**.
 
 Quando o compartilhamento for concluído, clique em **Validar conexão** na caixa de diálogo e em **Salvar**.
+
+## Configurações de comprovação
+
+O cartão **Configurações de Comprovação** abre as configurações para auditorias de Comprovação, como links a serem ignorados. **Gerenciar configurações** do Select para abri-las. É possível alterar as configurações de um site ou de toda a organização, se você tiver permissão. Para obter mais informações, consulte [Configurações de auditoria de comprovação](./preflight/audit-settings.md).
 

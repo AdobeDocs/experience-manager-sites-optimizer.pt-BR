@@ -4,10 +4,10 @@ description: Saiba como interpretar os resultados da auditoria de Comprovação,
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: b17260f7dbb82fd26120fd90c1d21a22d33949b1
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '1703'
-ht-degree: 0%
+source-wordcount: '1849'
+ht-degree: 1%
 ---
 
 # Resultados de auditoria na simulação
@@ -18,11 +18,15 @@ Quando as auditorias forem concluídas, a Comprovação exibirá os resultados n
 
 A barra de ferramentas na parte superior do painel de resultados fornece ações para a execução atual:
 
-* **Reanalisar** - Inicie uma auditoria totalmente nova na página atual. A opção Reanalisar sempre descarta os resultados exibidos e executa cada auditoria novamente, portanto, use-a sempre que desejar novos resultados — por exemplo, após editar a página. Selecione **Reanalisar** na barra de ferramentas.
+* **Reanalisar** - Inicie uma auditoria totalmente nova na página atual. A opção Reanalisar sempre descarta os resultados exibidos e executa cada auditoria novamente, portanto, use-a sempre que desejar novos resultados — por exemplo, após editar a página. Select **Reanalisar** na barra de ferramentas.
 * **Exportar** - Baixe a execução atual como um arquivo **CSV** (compatível com planilha) ou **PDF** (um documento formatado). Dependendo do seu ambiente, selecione **Exportar** na barra de ferramentas ou em **Mais ações** (**...**) menu.
-* **Configurações** - Use **Mostrar links de navegação do site** para incluir links de navegação do site (atualmente apenas Links Internos). Selecione o ícone de engrenagem ou abra **Mais ações** (**...**) e selecione **Configurações**. As configurações estão disponíveis antes ou depois de uma execução, mas não enquanto auditorias estão em execução ou no Editor universal. Consulte [Incluir links de navegação do site](./opportunities/seo/internal-links.md#include-site-navigation-links).
+* **Opções** - Use **Mostrar links de navegação do site** para incluir links de navegação do site (atualmente apenas Links Internos). **Opções** do Select (o ícone de controles deslizantes) ou abrir **Mais ações** (**...**) e selecione **Opções**. As opções estão disponíveis antes ou depois de uma execução ser concluída, mas não durante a execução de auditorias. Consulte [Incluir links de navegação do site](./opportunities/seo/internal-links.md#include-site-navigation-links).
+* **Configurações** - Abra as [configurações de auditoria de Comprovação](./audit-settings.md) do site, como os links a serem ignorados, no AEM Sites Optimizer em uma nova guia do navegador. Diferentemente das **Opções**, essas configurações se aplicam a todos que executam a Comprovação no site. **Configurações** do Select (o ícone de engrenagem) ou abra **Mais ações** (**...**) e selecione **Configurações**.
+* **Ajuda** - Abra a documentação de Comprovação em uma nova guia do navegador. Select **Ajuda** (o ícone de ponto de interrogação) ou abra **Mais ações** (**...**) e selecione **Ajuda**. A ajuda também está disponível durante a execução de auditorias.
 
-Se você alterar uma configuração após uma execução, um ponto em **Reanalisar** e o rótulo **Reanalisar para aplicar novas configurações** indicarão que os resultados exibidos usaram uma configuração diferente. Selecione **Reanalisar** para aplicar a configuração salva a uma nova execução.
+![O menu Mais ações no cabeçalho Comprovação, com Exportação, Opções, Configurações e Ajuda](./assets/audit-results/more-actions-menu.png){align="center"}
+
+Se você alterar uma configuração após uma execução, um ponto em **Reanalisar** e o rótulo **Reanalisar para aplicar novas configurações** indicarão que os resultados exibidos usaram uma configuração diferente. Select **Reanalyze** para aplicar a configuração salva a uma nova execução.
 
 Ao exportar, você também pode escolher o que incluir:
 
@@ -33,7 +37,7 @@ Auditorias que não puderam ser concluídas são sempre incluídas, qualquer que
 
 >[!NOTE]
 >
->As exportações do PDF são sempre geradas em inglês, independentemente do idioma da interface. As exportações de CSV seguem o idioma da interface o mais próximo possível.
+>As exportações de CSV e PDF usam o idioma da interface. O texto da página, como texto de elemento e URLs, não é traduzido. Alguns detalhes da auditoria estão disponíveis apenas em inglês.
 
 ## Medidor de resultados
 
@@ -49,7 +53,7 @@ Enquanto as auditorias ainda estão em execução, o painel mostra a **página A
 
 Comprove auditorias relacionadas a grupos em categorias, como **SEO** e **Acessibilidade**. Cada categoria aparece como um cartão que mostra o número de oportunidades encontradas ou indica que todas as auditorias foram aprovadas sem oportunidades.
 
-Expanda uma categoria para ver suas auditorias individuais. Cada auditoria mostra se passou ou encontrou oportunidades, uma breve descrição e uma contagem das oportunidades encontradas. Selecione uma auditoria que encontrou oportunidades para abrir sua página de detalhes.
+Expanda uma categoria para ver suas auditorias individuais. Cada auditoria mostra se passou ou encontrou oportunidades, uma breve descrição e uma contagem das oportunidades encontradas. A Select fez uma auditoria que encontrou oportunidades para abrir sua página de detalhes.
 
 Uma categoria pode mostrar resultados enquanto algumas de suas auditorias ainda estão em execução. Seu status diz, por exemplo, **3/3 auditorias aprovadas até agora**. Essa contagem inclui apenas as auditorias que retornaram resultados, portanto, pode ser alterada à medida que mais resultados chegam. Expanda a categoria para ver quais auditorias ainda estão em execução. Uma categoria sem oportunidades mostra a marca de seleção totalmente limpa somente após a conclusão do trabalho pendente.
 
@@ -68,11 +72,13 @@ Para obter a lista completa das categorias de auditoria e das auditorias em cada
 
 A página de detalhes mostra as oportunidades que a auditoria selecionada encontrou. Quando o mesmo problema ocorre em mais de um local, cada ocorrência é chamada de instância. Use o navegador (**Instância anterior** e **Próxima instância**) para percorrê-las; ele mostra sua posição, por exemplo *1 de 5 instâncias encontradas*. Para retornar ao painel de resultados, selecione a seta para trás ao lado do título da auditoria; o painel é reaberto com a categoria da auditoria expandida.
 
+Nas páginas de detalhes **Links Internos** e **Links Externos**, um ícone de engrenagem no final do título de auditoria abre as [configurações](./audit-settings.md) da auditoria no AEM Sites Optimizer, em uma nova guia do navegador. Sua dica de ferramenta nomeia a auditoria, por exemplo **configurações de Links Internos**.
+
 Para auditorias que identificam uma URL específica na página, a seção **Elemento** aparece na parte superior do cartão para introduzir o item, e o restante da oportunidade segue abaixo dele em sua própria seção.
 
 Quando mais de uma oportunidade afeta o mesmo item (por exemplo, vários problemas com o mesmo link), a Comprovação os mostra juntos em um cartão, cada um em sua própria seção intitulada com seu número de instância, como **Instância 3**. O navegador mostra um intervalo em vez de uma única posição, por exemplo *3-5 de 12 instâncias encontradas*.
 
-![A página de detalhes da auditoria de Links Internos, mostrando o filtro da instância, uma oportunidade e a seção URL Atual](./assets/audit-results/audit-detail.png){align="center"}
+![A página de detalhes da auditoria de Links Internos, mostrando o ícone de engrenagem das configurações de Links Internos, o filtro da instância, uma oportunidade e a seção URL Atual](./assets/audit-results/audit-detail.png){align="center"}
 
 Cada oportunidade inclui:
 
@@ -83,12 +89,12 @@ Cada oportunidade inclui:
   * **Elemento: Seletor** - o seletor de CSS do elemento, quando nenhum texto ou imagem está disponível.
 
   Para copiar, passe o mouse sobre ou focalize a seção. **Elemento: Texto** mostra **Mais ações** (**...**) menu com **Copiar texto** e **Copiar seletor**. **Elemento: Imagem** e **Elemento: Seletor** mostram um ícone de cópia que copia o seletor de CSS. Uma mensagem de confirmação é exibida quando a cópia é bem-sucedida.
-* Para oportunidades de **Links Internos** e **Canônico**, uma seção **URL Atual** que mostra a URL envolvida. Selecione **Copiar URL** para copiá-la ou **Abrir em nova guia** para abri-la.
+* Para oportunidades de **Links Internos** e **Canônico**, uma seção **URL Atual** que mostra a URL envolvida. Select **Copie a URL** para copiá-la, ou **Abra em uma nova guia** para abri-la.
 * Uma seção **Sugestão** com uma correção recomendada. Quando a sugestão é gerada pela IA, ela é marcada como uma sugestão gerada pela IA e pode incluir um breve raciocínio explicando a correção sugerida.
 
 ### Filtrar instâncias
 
-Algumas auditorias fornecem um filtro que focaliza a página de detalhes nas instâncias que você deseja revisar. Quando uma auditoria fornece um, um ícone de filtro aparece ao lado do cabeçalho **Instâncias**. Selecione o ícone e escolha uma opção. A página de cada auditoria descreve suas opções de filtro.
+Algumas auditorias fornecem um filtro que focaliza a página de detalhes nas instâncias que você deseja revisar. Quando uma auditoria fornece um, um ícone de filtro aparece ao lado do cabeçalho **Instâncias**. Select o ícone e escolha uma opção. A página de cada auditoria descreve suas opções de filtro.
 
 Quando você seleciona uma opção diferente do padrão, seu nome aparece ao lado do ícone de filtro e o navegador percorre somente as instâncias correspondentes. Se não houver correspondência, a Comprovação mostrará **Nenhuma instância corresponde a este filtro.** Quando um cartão mostra mais de uma oportunidade para o mesmo item, o filtro pode ocultar algumas delas.
 
@@ -101,8 +107,8 @@ Após a conclusão das auditorias, é possível localizar e entender rapidamente
 A comprovação destaca o elemento afetado no contexto, conectando o resultado no painel à sua localização no conteúdo. No Editor universal, a comprovação usa o contorno de seleção do editor. Em outros ambientes de criação, o destaque usa anéis de contorno contrastantes para permanecer visível no plano de fundo da página.
 
 1. Abra o painel Comprovação no contexto da página para auditar e selecione **Analisar página** para executar as auditorias.
-1. Selecione uma auditoria no painel de resultados e, em seguida, selecione uma oportunidade para revisar.
-1. Selecione **Destaque na página**. A visualização rola automaticamente para a área relevante e realça o elemento correspondente, para que você possa identificar e otimizar facilmente a oportunidade no contexto. Selecione **Realçar na página** novamente para remover o realce sem sair da oportunidade.
+1. O Select realiza uma auditoria no painel de resultados e, em seguida, seleciona uma oportunidade para revisar.
+1. Select **Destaque na página**. A visualização rola automaticamente para a área relevante e realça o elemento correspondente, para que você possa identificar e otimizar facilmente a oportunidade no contexto. Select **Destaque na página** novamente para remover o destaque sem sair da oportunidade.
 
 O realce não é possível para todas as oportunidades — por exemplo, quando uma oportunidade não está vinculada a um elemento específico, o elemento é oculto ou não está mais na página. Nesses casos, o botão **Realçar na página** está esmaecido; passe o mouse sobre ele para ver o motivo.
 

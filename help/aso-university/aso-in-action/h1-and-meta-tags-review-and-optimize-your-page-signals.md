@@ -23,7 +23,7 @@ Assista à lição e use o artigo abaixo para revisar o fluxo de trabalho. A apr
 
 A oportunidade **Tags H1 e Meta** no Adobe Sites Optimizer sugere melhorias no cabeçalho principal, na tag de título e na meta descrição de uma página. Ele reúne pesquisa de palavra-chave, seleção de página e verifica o texto proposto para que você possa revisar as recomendações em vez de redigir todas as alterações do zero. Você decide quais alterações editar ou aprovar. Atualizar a fonte de conteúdo e publicar a página ao vivo são etapas separadas.
 
-Para obter orientação sobre produtos públicos relacionados, consulte a [oportunidade de metadados inválida ou ausente](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata).
+Para obter orientação sobre produtos públicos relacionados, consulte a [oportunidade de metadados inválida ou ausente](https://experienceleague.adobe.com/pt-br/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata).
 
 Este artigo segue o fluxo de trabalho demonstrado no vídeo que acompanha a Adobe Sites Optimizer University.
 
@@ -137,12 +137,12 @@ O Adobe Sites Optimizer traz a detecção de problemas de metadados, textos suge
 
 ### Oportunidade de metadados inválidos ou ausentes
 
-A documentação [Oportunidade de metadados inválida ou ausente](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata) da Adobe descreve como identificar problemas de metadados, gerar valores sugeridos, exibir o raciocínio da IA e editar sugestões. O vídeo Tags H1 e Meta demonstra o processo de revisão em sua interface gravada. Verifique os requisitos de conexão, as permissões e as instruções de implantação atuais para seu próprio site antes de aplicar as alterações.
+A documentação [Oportunidade de metadados inválida ou ausente](https://experienceleague.adobe.com/pt-br/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata) da Adobe descreve como identificar problemas de metadados, gerar valores sugeridos, exibir o raciocínio da IA e editar sugestões. O vídeo Tags H1 e Meta demonstra o processo de revisão em sua interface gravada. Verifique os requisitos de conexão, as permissões e as instruções de implantação atuais para seu próprio site antes de aplicar as alterações.
 
 ## Documentação relacionada
 
-* [Introdução ao Adobe Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [Oportunidade de metadados inválidos ou ausentes](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+* [Introdução ao Adobe Sites Optimizer](https://experienceleague.adobe.com/pt-br/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [Oportunidade de metadados inválidos ou ausentes](https://experienceleague.adobe.com/pt-br/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 * [Como o Google gera links de título](https://developers.google.com/search/docs/appearance/title-link)
 * [Como o Google gera trechos de pesquisa](https://developers.google.com/search/docs/appearance/snippet)
 

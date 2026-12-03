@@ -7,10 +7,10 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 13b7b57ec635aa7d353bb3efe5edab8e1ea53ae8
+source-git-commit: 62db8d01393546fd61d7e7307f7fa1d9a5fa07bf
 workflow-type: tm+mt
-source-wordcount: '5248'
-ht-degree: 1%
+source-wordcount: '6220'
+ht-degree: 0%
 ---
 
 # Notas de versão
@@ -19,7 +19,62 @@ Esta página documenta as atualizações mais recentes, os novos recursos e as m
 
 Os recursos marcados como **(Acesso antecipado)** estão disponíveis mediante solicitação — entre em contato com a equipe de sua conta ou o Engenheiro de sucesso do cliente para habilitá-los para sua organização.
 
-## 16-18 de novembro de 2026 {#november-16-18-2026}
+## 30 de novembro-2 de dezembro de 2026 {#november-30-december-2-2026}
+
+### Novos recursos
+
+- **Visualização do relatório do Sites Optimizer Insights (Acesso antecipado)** — Os usuários de avaliação podem abrir um relatório da Página inicial para analisar oportunidades de otimização adicionais, classificadas por valor anual projetado, com indicadores de prioridade claros e resumos de valores compactos.
+- **Atualização do Conteúdo** — Compare o conteúdo original com as atualizações sugeridas, edite o texto de substituição e implante atualizações qualificadas após uma verificação de acesso de edição. Revisar sugestões ignoradas e atualizações implantadas em guias dedicadas.
+- **Rastreamento do Progresso do Problema (Acesso Antecipado)** — Rastreie os problemas restantes e resolvidos com o progresso geral e detalhamentos de categoria. Os totais permanecem estáveis quando você alterna os tipos de oportunidade.
+
+### Aprimoramentos
+
+- **Acesso ao Perfil do Site** — O Perfil do Site e sua arquitetura, renderização no lado do cliente, inserção de conteúdo e exibições de resolução de imagem agora estão disponíveis para sites do AEM as a Cloud Service e do Edge Delivery Services, sujeitos a permissões de acesso.
+- **Revisão de Implantação de Texto Alternativo** — Revise as alterações de conteúdo específicas planejadas para cada correção de texto alternativo selecionada antes da implantação, incluindo campos, ativos e alterações de herança afetados, quando disponíveis.
+- **Organização de correção de rótulo ARIA (acesso antecipado)** — Concentre-se em rótulos prontos para corrigir, distinguir problemas que precisam de um desenvolvedor e expandir linhas compactas para revisar correções de código já confirmadas em tempo real.
+- **Implantação do Call-to-action no Gerenciador de vários sites do AEM (Acesso antecipado)** — Ao implantar uma correção para um call to action ausente acima da dobra, escolha a página de origem ou a cópia local e revise as consequências da herança e as permissões de destino.
+- **Disponibilidade das Configurações de Comprovação** — As configurações agora mostram somente as auditorias de Comprovação habilitadas para o site selecionado, para que você possa se concentrar nas verificações que serão executadas.
+- **Solicitações de Acesso Completo de Agentes Pessoais** — Os usuários de avaliação podem solicitar acesso completo à Otimização de Agentes Pessoais mesmo depois de entrar em contato com as vendas sobre outro recurso, e ver quem solicitou acesso e quando.
+
+### Correções de erros
+
+- O Tráfego de agente pessoal agora retém medidas de dias de log completos quando outros dias estão incompletos, identifica dias excluídos e torna os avisos de dados acessíveis por clique, toque ou teclado.
+- A Otimização de agente pessoal agora oculta o Tráfego quando não há medições ou outras atividades suportadas para mostrar, mantendo o foco na Disponibilidade.
+- Os links da documentação do Centro de ajuda e das notas de versão agora são abertos no idioma selecionado quando a Experience League oferece suporte a eles.
+- Os rótulos de status do escopo de auditoria agora envolvem em vez de serem cortados.
+
+## 23-29 de novembro de 2026 {#november-23-29-2026}
+
+### Novos recursos
+
+- **Verificação gratuita de agente pessoal** — Os usuários de avaliação podem revisar as verificações de site selecionadas e o resultado da tarefa de um agente pessoal, com indicadores claros sobre o que o acesso completo desbloqueia. O progresso e os resultados são atualizados automaticamente enquanto a verificação é executada.
+
+### Aprimoramentos
+
+- **Exploração de Relatório de Acessibilidade (Acesso Antecipado)** — Explore todas as páginas auditadas, inspecione descobertas no nível do elemento, exporte detalhes do problema e revise explicações de alterações nos relatórios de acessibilidade atualizados. A orientação do gráfico de tendência distingue as alterações nas páginas auditadas das alterações nos problemas em páginas comparáveis.
+- **Edição de Tarefa do Agente Pessoal (Acesso Antecipado)** — As orientações de duração da tarefa e as notificações sobre edições conflitantes ajudam a salvar as tarefas que o próximo teste de preparação pode usar.
+- **Detalhes da Pesquisa de Agente Pessoal (Acesso Antecipado)** — Os detalhes da execução de preparação agora listam as pesquisas realizadas em seu site juntamente com as pesquisas da Web, quando disponíveis.
+- **Orientação para correção do código Core Web Vitals** — Os patches de código agora têm um rótulo **Beta** com orientação para analisá-los com seus desenvolvedores e testar fora da produção antes da implantação.
+- **Áreas de oportunidade sem novos problemas** — Os clientes pagos podem revisar as áreas de oportunidade sem novas otimizações em vez de fazer com que essas áreas desapareçam da lista.
+- **Orientação sobre o tamanho do tíquete Jira** — Antes de criar um tíquete, veja quando a descrição excede o limite do Jira e se é necessário encurtar as descrições ou selecionar menos problemas.
+- **Revisão do Escopo das Configurações de Comprovação** — Examine as configurações específicas do site junto com as configurações da organização herdadas, altere os escopos autorizados nas caixas de diálogo de edição e identifique as adições não salvas.
+
+### Correções de erros
+
+- **Marcar como implantado** agora atualiza sugestões qualificadas que anteriormente permaneciam inalteradas após a ação, e correções concluídas manualmente são identificadas corretamente em exibições e exportações implantadas.
+- A cobertura de auditoria em Configurações agora é carregada quando os resultados da auditoria incluem apenas uma data de última execução e não listam mais verificações de títulos obsoletos.
+- As descrições de cobertura de auditoria agora esclarecem que as auditorias são executadas automaticamente em uma programação recorrente e dependem de fontes de dados conectadas.
+- A otimização de agente pessoal não solicita mais que você conecte registros que já estão conectados.
+- O Tráfego do agente pessoal não conta mais redirecionamentos como solicitações de página bem-sucedidas, identifica páginas de erro 404 detectadas e esclarece quais verificações de protocolo são excluídas dos totais da página.
+- O Tráfego de agente pessoal agora explica que as solicitações de agente não assinadas podem resultar em uma contagem menor, em vez de sugerir que todas as visitas estão ausentes.
+- O Tráfego de agente pessoal retém as últimas medidas de log completo disponíveis quando os logs mais recentes não foram lidos, com datas que deixam sua idade clara.
+- Os relatórios de acessibilidade agora usam o escopo de página auditado real e evitam mostrar uma alteração de porcentagem quando os períodos de relatório não são comparáveis.
+- Os links de relatórios de acessibilidade identificam claramente as correções de Texto alternativo e Contraste de cores, e as anotações de gráficos de tendências não são mais cortadas nas bordas do gráfico.
+- As oportunidades de acessibilidade agora indicam corretamente se seus problemas contribuem para o relatório de acessibilidade.
+- Os avisos de implantação de texto alternativo não sobrepõem mais seus cabeçalhos ou as orientações de permissão de repetição.
+- As listas de oportunidades de avaliação não anunciam mais verificações de taxa de cliques obsoletas como recursos bloqueados.
+
+## 16-22 de novembro de 2026 {#november-16-22-2026}
 
 ### Novos recursos
 
@@ -31,6 +86,8 @@ Os recursos marcados como **(Acesso antecipado)** estão disponíveis mediante s
 - **Taxas de conversão de tráfego pago (acesso antecipado)** — Consulte as taxas de conversão do Adobe Analytics por página no Relatório de tráfego pago e sua exportação de CSV quando os dados de conversão estiverem disponíveis para o período selecionado.
 - **Insights de avaliação** — Os cartões de métricas de avaliação agora se adaptam a telas menores e explicam que a atualização desbloqueia insights adicionais de acessibilidade e integridade do site.
 - **Conexão com a Jira Cloud** — As configurações agora identificam explicitamente a Jira Cloud no cartão de conexão e na ação, esclarecendo qual serviço Jira você pode conectar.
+- **Implantação de rótulo ARIA** — Implante correções de rótulo ARIA qualificadas e verificadas para o AEM Author a partir da oportunidade de acessibilidade, em vez de aplicar manualmente cada rótulo.
+- **Detalhes da Tarefa de Tráfego do Agente Pessoal (Acesso Antecipado)** — Revise tarefas em uma lista com as páginas visitadas pelos agentes e os erros encontrados, juntamente com caminhos de página mais claros e dados de página superior de logs de tráfego completos, quando disponíveis.
 
 ### Correções de erros
 
@@ -40,6 +97,11 @@ Os recursos marcados como **(Acesso antecipado)** estão disponíveis mediante s
 - As correções de código de acessibilidade confirmadas online agora exibem o **Live** em vez do **Patch pronto** e não solicitam que você confirme a implantação novamente.
 - O Texto Alt **Detalhes** não mostra mais controles de seleção ou de ação em massa quando nem as correções automáticas nem a criação de tíquete Jira estão disponíveis.
 - Os blocos de contagem de perfis de site não incluem mais a palavra em inglês &quot;of&quot; quando outro idioma é selecionado.
+- **Últimas datas rastreadas** agora são exibidas corretamente nos idiomas no Core Web Vitals, no Relatório da Área de Trabalho de Acessibilidade e na Análise de Tráfego Paga.
+- Os rótulos de problemas de metadados na revisão de implantação do Gerenciador de vários sites da AEM agora usam o idioma selecionado e vinculam sem sobrepor informações adjacentes.
+- A implantação de Backlinks quebrados agora explica consistentemente os requisitos de atualização ou bloqueia a implantação quando a configuração do site está incompleta.
+- Os botões **Implantar** desabilitados nas tabelas de oportunidade de avaliação agora explicam por que a implantação não está disponível.
+- Agora, os filtros de Texto Alternativo distinguem o texto alternativo ausente do texto alternativo vazio, e as mensagens de estado vazio descrevem corretamente a guia selecionada.
 
 ## 9-15 de novembro de 2026 {#november-9-15-2026}
 
@@ -65,7 +127,7 @@ Os recursos marcados como **(Acesso antecipado)** estão disponíveis mediante s
 - O link Diretrizes de usuário da IA na divulgação da IA agora é aberto no idioma selecionado.
 - Os anúncios de Novidades agora são exibidos em chinês simplificado e tradicional em vez de inglês.
 - Correção de um problema que impedia que usuários com a função de Sugestão automática editassem sugestões de links, textos alternativos e metadados corrompidos.
-- O Core Web Vitals agora desabilita o **Selecionar tudo** quando nenhuma sugestão pode ser selecionada e explica o motivo, inclusive quando os patches estão disponíveis apenas para download.
+- O Core Web Vitals agora desabilita o **Select all** quando nenhuma sugestão pode ser selecionada e explica o motivo, inclusive quando os patches estão disponíveis apenas para download.
 - As caixas de diálogo de implantação agora permanecem abertas enquanto uma solicitação de implantação é processada, em vez de fechar imediatamente.
 - A implantação de Texto Alternativo agora explica quando a página original não pode ser determinada e o destino **Source** não está disponível.
 - A cobertura de auditoria em Configurações agora lista as verificações da cadeia de redirecionamento ativadas em vez das verificações da página de erro 404 e descreve a seção como uma exibição somente leitura das auditorias disponíveis.
@@ -275,7 +337,7 @@ Os recursos marcados como **(Acesso antecipado)** estão disponíveis mediante s
 - **Controles de Lista de Oportunidades** — Filtre e classifique oportunidades por URL, status com estrelas, prioridade ou recenticidade, salve exibições na URL para compartilhamento e exporte dados de sugestão para CSV.
 - **Controles de Fluxo de Trabalho de Sugestão** — Edite as sugestões geradas pela IA antes da implantação, ignore as sugestões individuais, ignore as oportunidades completas e restaure as oportunidades ignoradas quando elas se tornarem relevantes novamente.
 - **Histórico de Implantação** — Analise o histórico de implantação por data, diferencie implantações automáticas de alterações marcadas como implantadas manualmente e siga os links de solicitação de pull para correções baseadas em código.
-- **Integrações de marca e Slack** — Selecione uma marca Adobe GenStudio para gerar conteúdo sobre a marca e compartilhe atualizações de otimização relevantes com um canal do Slack configurado.
+- **Integrações de marca e Slack** — Select e Adobe GenStudio oferecem uma marca para geração de conteúdo na marca e compartilham atualizações de otimização relevantes com um canal Slack configurado.
 
 ## 6-19 de agosto de 2026
 

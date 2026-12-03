@@ -8,7 +8,7 @@ duration: 421
 last-substantial-update: 2026-12-01
 jira: KT-23323
 hide: true
-source-git-commit: fe9e480690b875a6deda9604f1d90850fd3c37a1
+source-git-commit: e89479c4c41b14c5a76a3de855a1a2d788064805
 workflow-type: tm+mt
 source-wordcount: '1764'
 ht-degree: 0%
@@ -77,7 +77,7 @@ A lição explica como o Adobe Sites Optimizer usa os dados de pesquisa e de pal
 
 Para cada grupo relevante, o sistema seleciona uma página qualificada de melhor ajuste. Isso ajuda a evitar que várias páginas concorram pela mesma intenção de pesquisa. Se não houver informações suficientes para fazer uma correspondência adequada, uma recomendação poderá ser adiada.
 
-![Diagrama conceitual do processo de correspondência da lição. Os dados de pesquisa e palavra-chave do Semrush informam grupos de consultas com intenção semelhante. Um grupo relevante corresponde a uma página qualificada de melhor ajuste. As recomendações são avaliadas separadamente para sua H1, tag de título e metadescrição, portanto, nem todas as tags precisam ser alteradas. Uma recomendação pode ser adiada se não houver informações suficientes para uma correspondência adequada.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png)
+![Diagrama conceitual do processo de correspondência da lição. Os dados de pesquisa e palavra-chave do Semrush informam grupos de consultas com intenção semelhante. Um grupo relevante corresponde a uma página qualificada de melhor ajuste. As recomendações são avaliadas separadamente para sua H1, tag de título e metadescrição, portanto, nem todas as tags precisam ser alteradas. Uma recomendação pode ser adiada se não houver informações suficientes para uma correspondência adequada.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png){width="66%" align="center"}
 
 *A lição conecta a intenção de pesquisa a uma página adequada e, em seguida, avalia as recomendações para cada marca separadamente.*
 
@@ -95,13 +95,13 @@ A apresentação usa Frescopa Coffee com dados de exemplo preparados. Os resulta
 
 1. **Comparar Existente e Recomendação.** Verifique se o texto proposto reflete o assunto, os produtos e as declarações da página. Uma correspondência de palavra-chave é útil somente quando se ajusta ao conteúdo.
 
-   ![A tabela Corrigir metatags compara os valores Existentes e de Recomendação para H1, Título da Meta e Descrição da Meta.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png)
+   ![A tabela Corrigir metatags compara os valores Existentes e de Recomendação para H1, Título da Meta e Descrição da Meta.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png){align="center"}
 
    *Comparar a redação existente com cada recomendação. Frescopa Coffee preparou dados de exemplo, capturados às 05:43 no vídeo.*
 
 1. **Abrir Exibir lógica de IA.** Leia a explicação junto à página. A lógica sustenta a decisão; não substitui a verificação dos fatos.
 
-   ![O popover da lógica da IA explica como o título proposto torna mais explícito o café e as cápsulas de café ensacados da página, mantendo o nome Frescopa.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png)
+   ![O popover da lógica da IA explica como o título proposto torna mais explícito o café e as cápsulas de café ensacados da página, mantendo o nome Frescopa.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png){align="center"}
 
    *Leia a lógica da IA ao lado da página antes de aceitar o texto. Dados de exemplo preparados, capturados às 06:01.*
 
@@ -109,7 +109,7 @@ A apresentação usa Frescopa Coffee com dados de exemplo preparados. Os resulta
 
 1. **Escolha a ação de conclusão apropriada.** Use **Marcar como implantado** somente para registrar uma alteração concluída em outro lugar. Para aplicar linhas aprovadas por meio de uma conexão com suporte, o fluxo de trabalho demonstrado usa **Implantar no autor**.
 
-   ![Três linhas de recomendação foram selecionadas e o botão Implantar no autor está habilitado. Um banner declara Simulação local: nenhum site é alterado.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png)
+   ![Três linhas de recomendação foram selecionadas e o botão Implantar no autor está habilitado. Um banner declara Simulação local: nenhum site é alterado.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png){align="center"}
 
    *O Select analisou as linhas antes de usar a Implantação para o autor. Simulação local com dados de exemplo preparados, capturados em 06:21:, não ocorreram alterações no site. A atualização da origem não publica a página.*
 

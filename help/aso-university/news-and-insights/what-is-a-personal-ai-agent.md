@@ -17,7 +17,7 @@ ht-degree: 1%
 
 Por **Quentin Yacoub**, especialista em SEO/GEO
 
->[!VIDEO](https://video.tv.adobe.com/v/3509201/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509217/?captions=por_br&learn=on&enablevpops)
 
 Um agente de IA pessoal é um assistente de IA que pega uma meta de uma pessoa e a conclui na Web para ela. Ele usa seu próprio navegador para pesquisar, clicar e preencher formulários, e continua trabalhando depois que a pessoa fecha o aplicativo. Ao contrário de um chatbot, que lê suas páginas para responder a uma pergunta, um agente opera seu site, portanto, ele precisa de uma interface que possa usar. Tornar suas páginas acessíveis é a maneira mais prática de se preparar, e as mesmas correções ajudam as pessoas também.
 

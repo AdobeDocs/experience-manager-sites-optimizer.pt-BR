@@ -218,7 +218,7 @@ formulários, em que uma ferramenta salva muitos passos de um agente pessoal e e
 * [Explicador de WebMCP, Grupo da comunidade de aprendizado de máquina Web W3C](https://github.com/webmachinelearning/webmcp)
 * [WebMCP, Chrome para desenvolvedores](https://developer.chrome.com/docs/ai/webmcp)
 * [Ferramentas do site, Aprendizagem do ChatGPT](https://learn.chatgpt.com/docs/webmcp)
-* [Oportunidade de problemas de acessibilidade, AEM Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [Oportunidade de problemas de acessibilidade, AEM Sites Optimizer](https://experienceleague.adobe.com/pt-br/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 
 ## Sobre o autor
 

@@ -4,9 +4,9 @@ description: Saiba como configurar auditorias de Comprovação para um site ou p
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '2010'
+source-wordcount: '2412'
 ht-degree: 0%
 ---
 # Configurações de auditoria de comprovação
@@ -21,6 +21,7 @@ As seguintes auditorias têm configurações:
 |---|---|---|
 | [Links externos](./opportunities/seo/external-links.md) | **Domínios a serem ignorados** | Os links para esses domínios e seus subdomínios não são verificados ou relatados. |
 | [Links internos](./opportunities/seo/internal-links.md) | **URLs a serem ignoradas** | Os links que correspondem a essas entradas não são verificados, contados ou relatados. |
+| [Pesquisa de termos](./opportunities/seo/term-search.md) | **Pesquisar termos** | Localiza palavras e frases configuradas, com substituições opcionais recomendadas. |
 
 ## Abra as configurações de Comprovação
 
@@ -59,6 +60,7 @@ https://experience.adobe.com/#/@<org>/sites-optimizer/sites/<site id>/settings/p
 |---|---|
 | Links externos | `external-links-preflight` |
 | Links internos | `internal-links-preflight` |
+| **Pesquisa de Termos** | `term-search` |
 
 Sem o parâmetro `audit`, a página é aberta com todas as auditorias recolhidas. O mesmo acontece quando o valor não está na tabela ou quando a auditoria não é executada para o site. Nesses casos, a página também remove o parâmetro do URL.
 
@@ -96,19 +98,23 @@ A página mostra as entradas de ambas as listas em uma tabela. A coluna **Escopo
 
 A próxima coluna, nomeada com base na configuração, como **URLs a serem ignoradas**, mostra a entrada. Se você puder alterar a entrada, sua linha também terá os botões editar e remover.
 
+Para **Domínios a serem ignorados** e **URLs a serem ignorados**, as seguintes regras se aplicam:
+
 * Uma entrada para este site não pode repetir uma entrada da organização, pois a entrada da organização já se aplica a este site. A página mostra **Esta entrada já se aplica à organização.**
 * Quando você adiciona uma entrada de organização que a lista deste site já tem, a página remove a entrada da lista deste site e informa isso. As listas de outros sites não são alteradas.
 * Uma entrada pode estar em ambas as listas se tiver sido salva em ambas antes. Quando você pode alterar as configurações da organização e editar esta entrada, a caixa de diálogo começa em **Organização** e sua alteração substitui ambas as cópias.
+
+**Os termos de pesquisa** usam colunas separadas para **Texto de pesquisa** e **Substituição recomendada**. Uma entrada de site pode repetir um termo de pesquisa de organização para fornecer uma substituição diferente para esse site. Consulte [Pesquisa de termos: Termos de pesquisa](#term-search-search-terms).
 
 ## Adicionar, alterar e remover entradas
 
 Para adicionar uma entrada:
 
 1. Expanda a auditoria.
-1. Select **Adicionar**. Uma caixa de diálogo é aberta.
+1. Selecione **Adicionar**. Uma caixa de diálogo é aberta.
 1. Informe a entrada.
 1. Se você puder alterar as configurações da organização, escolha **Aplica-se a**: **Este site** (o padrão) ou **Organização**. Caso contrário, a entrada se aplica a este site.
-1. Select **Adicionar**. Se a entrada não for válida, a caixa de diálogo informará o motivo e nada será adicionado.
+1. Selecione **Adicionar**. Se a entrada não for válida, a caixa de diálogo informará o motivo e nada será adicionado.
 
 Uma nova entrada mostra **Novo** na parte superior da tabela até que você salve.
 
@@ -198,3 +204,33 @@ Depois de adicionar uma entrada, a página pode mostrar um aviso em sua linha. U
 A página não adiciona uma entrada que uma entrada mais ampla já cobre. Por exemplo, `/a` já ignora `/a#top` e `https://www.example.com/a`, então você não pode adicioná-los. Para ignorar apenas os links mais estreitos, remova primeiro a entrada mais ampla.
 
 Para obter mais informações sobre a auditoria, consulte [auditoria de Links Internos](./opportunities/seo/internal-links.md).
+
+## Pesquisa de termos: Pesquisar termos
+
+A auditoria Pesquisa de termos encontra as palavras e frases em **Termos de pesquisa** e recomenda a substituição configurada para cada uma. As configurações de **Pesquisa de Termos** aparecem somente quando a auditoria está habilitada para o site.
+
+### Adicionar um termo de pesquisa
+
+1. [Abra as configurações de Comprovação](#open-the-preflight-settings) e expanda **Pesquisa de Termos**.
+1. Em **Termos de pesquisa**, selecione **Adicionar**.
+1. Insira o **Texto de pesquisa**, até 200 caracteres. Este campo é obrigatório. Espaços em branco à esquerda e à direita são removidos e espaços em branco consecutivos se tornam um único espaço.
+1. Opcionalmente, insira uma **Substituição recomendada**, até 500 caracteres. Deixe em branco para solicitar que os autores revisem o texto correspondente sem recomendar uma redação específica.
+1. Se você puder alterar as configurações da organização, escolha **Aplicável a**: **Este site** ou **Organização**.
+1. Select **Adicionar**, depois **Salvar** para a auditoria. Confirme quaisquer alterações em toda a organização quando solicitado.
+
+Cada lista aceita até 100 termos, portanto, um site pode usar até 200 termos em suas listas de site e organização. Uma substituição recomendada que é idêntica ao texto de pesquisa após a normalização de espaço em branco é rejeitada. Uma substituição que altera somente as letras maiúsculas, como `tbd` para `TBD`, é permitida.
+
+### Como os termos do site e da organização se combinam
+
+A auditoria verifica os termos de ambas as listas. O texto de pesquisa é comparado independentemente de letras maiúsculas ou minúsculas ao combinar entradas:
+
+* Um termo de site que não está na lista de organizações adiciona outro termo para verificação.
+* Uma entrada de site com o mesmo texto de pesquisa substitui a substituição recomendada da organização quando o site fornece uma substituição.
+* Uma substituição de site em branco mantém a substituição da organização. A tabela identifica a substituição como herdada.
+* Remover uma entrada de site restaura a entrada da organização, se existir. Isso não impede que a auditoria verifique o termo dessa organização.
+
+Use os botões editar e remover para alterar as entradas existentes e selecione **Salvar**. As configurações se aplicam à próxima execução de Comprovação. Select **Reanalisar** para verificar uma página com os termos salvos.
+
+Não há termos incorporados. Se ambas as listas estiverem vazias, uma auditoria de pesquisa de termo ativada será exibida como aprovada, pois não há nada a ser pesquisado.
+
+Para obter regras e orientações sobre como resolver resultados, consulte [Auditoria de pesquisa de termo](./opportunities/seo/term-search.md).

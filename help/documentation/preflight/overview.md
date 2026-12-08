@@ -10,9 +10,9 @@ topic_v2:
     internal-label: Metadata
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 59c097682899889aa2a5d76333f80cc58e28ff1e
+source-git-commit: d6cc75602d87ab6dd48ec623ba85b8f0cfe7da2a
 workflow-type: tm+mt
-source-wordcount: '389'
+source-wordcount: '391'
 ht-degree: 48%
 ---
 # Simulação do AEM Sites Optimizer
@@ -25,7 +25,7 @@ ht-degree: 48%
 
 A comprovação no AEM Sites Optimizer ajuda a validar e otimizar as páginas antes que elas entrem no ar, analisando o conteúdo e a estrutura e apresentando oportunidades com recomendações acionáveis. Ele foi desenvolvido para autores, profissionais de marketing e desenvolvedores que desejam garantir que as páginas tenham alta qualidade, bom desempenho e estejam prontas para publicação, reduzindo o retrabalho.
 
-Inicie a Comprovação do ambiente de criação e selecione **Analisar página** para executar suas auditorias. Uma auditoria avalia um aspecto da página, como seus metadados ou estrutura de cabeçalho, e auditorias relacionadas a Grupos de comprovação em categorias, como **SEO** e **Acessibilidade**. A comprovação relata a porcentagem de auditorias aprovadas na página, juntamente com as oportunidades encontradas — as coisas específicas que você pode melhorar, cada uma com uma recomendação acionável.
+Inicie a Comprovação do ambiente de criação e selecione **Analisar página** para executar suas auditorias. Uma auditoria avalia um aspecto da página, como metadados, estrutura de cabeçalho ou contraste de cores, e agrupa auditorias relacionadas a grupos de Comprovação em categorias, como **SEO** e **Acessibilidade**. A comprovação relata a porcentagem de auditorias aprovadas na página, juntamente com as oportunidades encontradas — as coisas específicas que você pode melhorar, cada uma com uma recomendação acionável.
 
 ## Comece a usar o Preflight
 

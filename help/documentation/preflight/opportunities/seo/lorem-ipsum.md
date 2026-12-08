@@ -5,14 +5,18 @@ badgePreflightSEO: label="Comprovação - SEO" type="Caution" url="../seo.md" to
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '375'
+source-wordcount: '448'
 ht-degree: 1%
 ---
 # Comprovação - auditoria Lorem ipsum
 
 A auditoria **Lorem ipsum** detecta um texto de espaço reservado que foi deixado no conteúdo da página.
+
+>[!NOTE]
+>
+>A auditoria Lorem ipsum está sendo descontinuada. Em vez disso, use a [Auditoria de pesquisa de termos](./term-search.md). A pesquisa de termos deve estar ativada para o site antes de você usá-la. Configure `lorem ipsum` como um termo de pesquisa para continuar verificando essa frase de espaço reservado. Embora ambas as auditorias estejam habilitadas, cada local correspondente é relatado em **Lorem ipsum** e **Term search**, até que a auditoria Lorem ipsum seja removida.
 
 ## Por que é importante
 
@@ -37,7 +41,7 @@ A auditoria procura a frase &quot;lorem ipsum&quot; em qualquer combinação de 
 
 ## Limitações conhecidas
 
-* **Somente &quot;lorem ipsum&quot;:** outro texto de espaço reservado, como &quot;TBD&quot; ou outras palavras de preenchimento latinas sem &quot;lorem ipsum&quot;, não foi detectado.
+* **Somente &quot;lorem ipsum&quot;:** outro texto de espaço reservado, como &quot;TBD&quot; ou outras palavras de preenchimento latinas sem &quot;lorem ipsum&quot;, não foi detectado. Para verificar palavras e frases configuradas, use a [Auditoria de pesquisa de termos](./term-search.md).
 * **Destaque na página:** não está disponível para o título ou os metadados da página, pois eles não aparecem na página. Use **Detalhes** e a caixa **Elemento** para localizar o texto.
 
 ## Como resolver

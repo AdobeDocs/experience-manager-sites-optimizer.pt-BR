@@ -2,9 +2,9 @@
 user-guide-title: Adobe Sites Optimizer University
 user-guide-description: Hub de aprendizagem da Sites Optimizer University
 hide: true
-source-git-commit: 99ccecc04e1f8e3d78062363c17a97ee7835d12e
+source-git-commit: 9724d0afbf496fe1c98dd1f73e10f6be5e889adf
 workflow-type: tm+mt
-source-wordcount: '74'
+source-wordcount: '82'
 ht-degree: 1%
 ---
 
@@ -12,10 +12,10 @@ ht-degree: 1%
 
 + [Visão geral](overview.md)
 + Notícias e insights {#news-and-insights}
-  + [O que é um agente pessoal de IA?](news-and-insights/what-is-a-personal-ai-agent.md)
-  + [Como otimizar um site para agentes de IA pessoais?](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
-  + [O que é Poppy: o Personal Agent Protocol?](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
-  + [O que é WebMCP](news-and-insights/what-is-webmcp.md)
+  + [O que é um agente pessoal de IA? (Em breve)](news-and-insights/what-is-a-personal-ai-agent.md)
+  + [Como otimizar um site para agentes de IA pessoais? (Em breve)](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
+  + [O que é Poppy: o Personal Agent Protocol? (Em breve)](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
+  + [O que é WebMCP (em breve)](news-and-insights/what-is-webmcp.md)
 + Adobe Sites Optimizer em ação {#aso-in-action}
   + [Autofix na Source (em breve)](aso-in-action/autofix-at-source-review-and-apply-your-optimizations.md)
   + [Links internos quebrados (em breve)](aso-in-action/broken-internal-links-find-and-fix-navigation-issues.md)

@@ -5,9 +5,9 @@ badgePreflightSEO: label="Comprovação - SEO" type="Caution" url="../seo.md" to
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
+source-git-commit: b9b85a69fbf835d4e9e3268803f690b53e1d4e6e
 workflow-type: tm+mt
-source-wordcount: '1406'
+source-wordcount: '1621'
 ht-degree: 0%
 ---
 # Comprovação - Auditoria de links internos
@@ -22,11 +22,16 @@ Um link interno quebrado é um beco sem saída para o leitor e um rastreo desper
 
 A auditoria relata uma oportunidade para cada link interno que tem um dos seguintes problemas:
 
-* **Link corrompido:** o link retorna um erro, como `Status 403` ou `Status 404`, ou ainda retorna `Status 500` ou `Status 501` depois que a simulação tenta novamente. Um link que atinge o erro após um redirecionamento é relatado da mesma forma.
+* **Link corrompido:** o link retorna `Status 404`, `Status 405` ou `Status 410`, ou redireciona em um loop por mais de 20 vezes. Um link que atinge um desses erros após um redirecionamento é relatado da mesma forma.
 * **Link não seguro:** o link usa `http://` em vez de `https://`. Quando a versão segura do mesmo URL funcionar, a Comprovação oferecerá como sugestão.
 * **URL do Editor:** o link aponta para uma URL do editor do AEM em vez da página de conteúdo. O link funciona durante a criação, que é o que facilita a perda, mas cada visitante acessa a interface de criação do. A comprovação sugere o URL do conteúdo.
 * **Fragmento ausente:** o link aponta para uma âncora, como `#pricing`, que a página de destino não tem. A página ainda abre, mas o leitor chega no topo dela em vez da seção desejada, portanto, é menos sério do que um link quebrado. Se a página tiver a mesma âncora com maiúsculas diferentes, a opção Comprovação sugerirá a âncora corrigida. Se a própria página de destino estiver corrompida, ela será relatada como **Link interrompido**.
-* **Link não verificado:** a verificação atingiu o tempo limite ou encontrou um erro de rede, ou o link continuou retornando `Status 429` (muitas solicitações) ou um erro de servidor diferente de `Status 500` ou `Status 501`, como `Status 503`. A comprovação não pode informar se o link funciona, portanto, ela solicita que você verifique o link sozinho em vez de relatá-lo como corrompido.
+* **Link não verificado:** A simulação não pode informar se o link funciona, portanto, ela solicita que você verifique o link sozinho em vez de relatá-lo como corrompido. Isso acontece quando:
+  * A verificação atinge ou atinge um erro de rede.
+  * O link solicita que você entre: retorna `Status 401` ou redireciona para a página de entrada.
+  * O link retorna `Status 403` (talvez você não tenha acesso à página), `Status 429` (muitas solicitações) ou um erro de servidor, como `Status 500` ou `Status 503`.
+  * A auditoria fica sem tempo antes de terminar de verificar o link.
+  * A comprovação não solicita o link porque ele não é seguro, por exemplo, um link para um caminho de sistema do AEM como `/libs`.
 
 Um link que é resolvido com sucesso não é sinalizado, mesmo quando tem vários redirecionamentos no caminho. Nenhum é um link que redireciona para um site diferente, porque não é mais um link interno.
 
@@ -43,11 +48,17 @@ A auditoria ignora dois tipos de links:
 
 ## Como os links são verificados
 
-A auditoria verifica os links da sua sessão de criação, para que eles sejam exibidos da maneira que você está conectado. Uma página que existe somente na instância do autor é resolvida corretamente em vez de parecer corrompida. Como o site está em execução e você está conectado, um erro como `Status 403` ou `Status 500` aponta para um problema com a página vinculada.
+A auditoria verifica os links da sua sessão de criação, para que eles sejam exibidos da maneira que você está conectado. Uma página que existe somente na instância do autor é resolvida corretamente em vez de parecer corrompida. Como o site está em execução e você está conectado, um erro como `Status 404` aponta para um problema com a página vinculada.
+
+Os links para a página que você está editando, incluindo os links para uma seção da mesma página, são verificados em relação à página quando a Comprovação é capturada. A simulação não carrega a página novamente. Em um site do Universal Editor, um link para a página que tem uma entrada na folha de redirecionamentos segue esse redirecionamento.
 
 Os links que o verificador de links do AEM já marcou como inválidos são incluídos na auditoria, mesmo que o editor remova o link clicável da página. Eles são então verificados novamente, em vez de considerados confiáveis, para que um link que tenha começado a funcionar desde então não seja relatado.
 
-Quando o tempo limite de uma verificação é atingido, ocorre um erro de rede, retorna `Status 429` ou um erro de servidor, a simulação repete o link mais duas vezes. Um link que funciona em uma tentativa não é relatado.
+Cada link tem até 30 segundos. Uma verificação que atinge o limite de tempo não é repetida. Uma verificação que atenda a um erro de rede ou de servidor é repetida uma vez. Um link que funciona na tentativa não é relatado.
+
+Um link que a Comprovação não pode verificar não interrompe a auditoria. Comprove relatórios que vinculam como não verificados e verifique o restante. A auditoria não pode ser concluída quando a sessão de logon não é mais válida, por exemplo, quando todos os links respondidos pela instância do autor solicitavam que você fizesse logon. Consulte [Auditorias que não puderam ser concluídas](../../audit-results.md#audits-that-could-not-be-completed).
+
+Em um site lento, a auditoria pode levar vários minutos. Se a auditoria for executada fora de tempo, os links já verificados manterão seus resultados. Os links que não foram verificados são relatados como não verificados, não como aprovados.
 
 Uma oportunidade é relatada para cada local em que um link é exibido, portanto, um link incorreto usado em três pontos fornece três instâncias para correção, cada uma destacando seu próprio ponto na página. Quando um desses pontos tiver mais de um problema, o comando Comprovação os mostrará juntos em uma única placa.
 

@@ -7,10 +7,10 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 62db8d01393546fd61d7e7307f7fa1d9a5fa07bf
+source-git-commit: 82dab18ce2ef5c3886ef134ad93f639a9c99c9ae
 workflow-type: tm+mt
-source-wordcount: '6220'
-ht-degree: 0%
+source-wordcount: '6715'
+ht-degree: 1%
 ---
 
 # Notas de versão
@@ -19,13 +19,35 @@ Esta página documenta as atualizações mais recentes, os novos recursos e as m
 
 Os recursos marcados como **(Acesso antecipado)** estão disponíveis mediante solicitação — entre em contato com a equipe de sua conta ou o Engenheiro de sucesso do cliente para habilitá-los para sua organização.
 
-## 30 de novembro-2 de dezembro de 2026 {#november-30-december-2-2026}
+## 7-9 de dezembro de 2026 {#december-7-9-2026}
+
+### Aprimoramentos
+
+- **Classificação de Problema de Acessibilidade** — Identifique descobertas de práticas recomendadas e problemas que precisem de revisão manual quando esses resultados estiverem disponíveis, com rótulos consistentes em detalhes de problemas, relatórios e exportações.
+- **Detalhes de Validação de Rótulo ARIA** — Antes da implantação, veja quando os rótulos propostos foram verificados no site sem alterá-los, em vez de em uma cópia.
+- **Cobertura de Tráfego do Agente Pessoal (Acesso Antecipado)** — Revise o tráfego do Agente Claude quando disponível e veja quando a contagem começou, sem tratar dias anteriores não medidos como tráfego zero.
+- **Contabilização de Tráfego de Protocolo do Personal Agent (Acesso Antecipado)** — Totais de tráfego, taxas de sucesso e detalhes do gráfico agora incluem verificações de arquivo de protocolo dos agentes quando essas solicitações são contadas, com explicações quando apenas as verificações de alguns agentes contribuem.
+
+### Correções de erros
+
+- Restauradas as ações **Exibir** para a Política de Segurança de Conteúdo, permissões de site, vulnerabilidades de site e problemas de script entre sites.
+- Os resultados de permissão do Relatório de insights agora mostram usuários afetados, caminhos e permissões recomendadas, e os resultados da Política de segurança de conteúdo e do Core Web Vitals exibem recomendações mais claras.
+- Os projetos que contêm apenas sites que não podem mais ser acessados agora ficam ocultos antes que você abra o seletor de projetos ou selecione um padrão.
+- Um erro temporário de conexão ou de servidor não remove mais um item de navegação da Otimização de agente pessoal disponível para o restante da sessão.
+- A disponibilidade do agente pessoal retém verificações quando um site não pode ser acessado e distingue problemas de conexão ou certificado de ocorrências de tempos limite e solicitações bloqueadas.
+- A disponibilidade do agente pessoal não exibe mais as datas não confirmadas do próximo teste nem promete uma programação de teste semanal.
+- A Otimização do Personal Agent mantém o tráfego oculto quando nenhuma atividade compatível está disponível e mostra suas guias sem alterar a seleção após o carregamento. Visualizações de tarefa, filtros e detalhes de implantação não causam mais saltos de página ou grandes espaços vazios.
+- Os cabeçalhos de verificações do Site de Agente Pessoal e as contagens de cheques bloqueados agora permanecem legíveis em larguras estreitas.
+- O Tráfego de agente pessoal agora retém o período de registro completo disponível quando uma origem de amostra não adiciona agentes medidos, em vez de reduzir desnecessariamente a janela de relatórios.
+
+## 30 de novembro-6 de dezembro de 2026 {#november-30-december-6-2026}
 
 ### Novos recursos
 
 - **Visualização do relatório do Sites Optimizer Insights (Acesso antecipado)** — Os usuários de avaliação podem abrir um relatório da Página inicial para analisar oportunidades de otimização adicionais, classificadas por valor anual projetado, com indicadores de prioridade claros e resumos de valores compactos.
 - **Atualização do Conteúdo** — Compare o conteúdo original com as atualizações sugeridas, edite o texto de substituição e implante atualizações qualificadas após uma verificação de acesso de edição. Revisar sugestões ignoradas e atualizações implantadas em guias dedicadas.
 - **Rastreamento do Progresso do Problema (Acesso Antecipado)** — Rastreie os problemas restantes e resolvidos com o progresso geral e detalhamentos de categoria. Os totais permanecem estáveis quando você alterna os tipos de oportunidade.
+- **Tour de Implantação de Backlinks Quebrados (Acesso Antecipado)** — Siga uma apresentação interativa de correções selecionadas, verificando onde a implantação grava as alterações e localizando correções implantadas.
 
 ### Aprimoramentos
 
@@ -35,11 +57,18 @@ Os recursos marcados como **(Acesso antecipado)** estão disponíveis mediante s
 - **Implantação do Call-to-action no Gerenciador de vários sites do AEM (Acesso antecipado)** — Ao implantar uma correção para um call to action ausente acima da dobra, escolha a página de origem ou a cópia local e revise as consequências da herança e as permissões de destino.
 - **Disponibilidade das Configurações de Comprovação** — As configurações agora mostram somente as auditorias de Comprovação habilitadas para o site selecionado, para que você possa se concentrar nas verificações que serão executadas.
 - **Solicitações de Acesso Completo de Agentes Pessoais** — Os usuários de avaliação podem solicitar acesso completo à Otimização de Agentes Pessoais mesmo depois de entrar em contato com as vendas sobre outro recurso, e ver quem solicitou acesso e quando.
+- **Análise de Correção de Agente Pessoal (Acesso Antecipado)** — Abra a oportunidade relevante a partir de uma conclusão de preparação e veja se as sugestões se aplicam às suas páginas, outras páginas ou correções aguardando um novo teste.
+- **Diretrizes de remediação do agente pessoal (acesso antecipado)** — Obtenha orientações específicas sobre barreiras de consentimento de cookies e conteúdo que os agentes não podem ler sem o JavaScript.
+- **Diagnóstico do Protocolo do Agente Pessoal (Acesso Antecipado)** — Identifique o endereço do arquivo de protocolo que falhou e para onde um redirecionamento enviou a solicitação.
+- **Verificações de Disponibilidade Bloqueadas (Acesso Antecipado)** — Faça a distinção entre as verificações que o site recusou e as que não executou, com detalhes para ajudar a resolver o problema de acesso.
 
 ### Correções de erros
 
 - O Tráfego de agente pessoal agora retém medidas de dias de log completos quando outros dias estão incompletos, identifica dias excluídos e torna os avisos de dados acessíveis por clique, toque ou teclado.
-- A Otimização de agente pessoal agora oculta o Tráfego quando não há medições ou outras atividades suportadas para mostrar, mantendo o foco na Disponibilidade.
+- O Tráfego do agente pessoal não relata mais uma tendência de alta ou baixa orientada por um único dia excepcionalmente ocupado e explica quando há muito poucas visitas disponíveis para mostrar o caminho de uma tarefa.
+- As correções de Backlinks quebrados elegíveis não são mais bloqueadas incorretamente da implantação no Dispatcher.
+- As páginas de sites em um projeto não desaparecem mais atrás de uma tela de carregamento quando a lista de projetos é atualizada.
+- As edições de Atualização de conteúdo agora são reabertas com o texto salvo atual, evitam avisos de falsos conflitos e restauram corretamente a regravação de IA ao reverter uma edição.
 - Os links da documentação do Centro de ajuda e das notas de versão agora são abertos no idioma selecionado quando a Experience League oferece suporte a eles.
 - Os rótulos de status do escopo de auditoria agora envolvem em vez de serem cortados.
 
@@ -127,7 +156,7 @@ Os recursos marcados como **(Acesso antecipado)** estão disponíveis mediante s
 - O link Diretrizes de usuário da IA na divulgação da IA agora é aberto no idioma selecionado.
 - Os anúncios de Novidades agora são exibidos em chinês simplificado e tradicional em vez de inglês.
 - Correção de um problema que impedia que usuários com a função de Sugestão automática editassem sugestões de links, textos alternativos e metadados corrompidos.
-- O Core Web Vitals agora desabilita o **Select all** quando nenhuma sugestão pode ser selecionada e explica o motivo, inclusive quando os patches estão disponíveis apenas para download.
+- O Core Web Vitals agora desabilita o **Selecionar tudo** quando nenhuma sugestão pode ser selecionada e explica o motivo, inclusive quando os patches estão disponíveis apenas para download.
 - As caixas de diálogo de implantação agora permanecem abertas enquanto uma solicitação de implantação é processada, em vez de fechar imediatamente.
 - A implantação de Texto Alternativo agora explica quando a página original não pode ser determinada e o destino **Source** não está disponível.
 - A cobertura de auditoria em Configurações agora lista as verificações da cadeia de redirecionamento ativadas em vez das verificações da página de erro 404 e descreve a seção como uma exibição somente leitura das auditorias disponíveis.
@@ -221,7 +250,7 @@ Os recursos marcados como **(Acesso antecipado)** estão disponíveis mediante s
 
 ### Aprimoramentos
 
-- **Tíquetes Jira em Massa para Acessibilidade (Acesso Antecipado)** — Selecione vários problemas de Acessibilidade, Contraste de Cores e Acessibilidade de Formulário e crie um tíquete Jira com um título agrupado e um único anexo de correção de código combinado.
+- **Tíquetes Jira em massa para acessibilidade (acesso antecipado)** — O Select apresenta vários problemas de acessibilidade, contraste de cores e acessibilidade de formulários e cria um tíquete Jira com um título agrupado e um único anexo de correção de código combinado.
 - **Métricas do Site Health Monitor** — O Site Health Monitor não usa mais a métrica de taxa de cliques (CTR) desativada em sua lógica de integridade ou painel.
 - **Comprovação de Correspondência de Site** — Quando uma página corresponde a mais de um site integrado, a Comprovação explica o problema e permite que você continue com um dos sites correspondentes.
 - **Sugestões de Texto Alternativo de Comprovação** — as oportunidades de Texto Alternativo mostram o texto alternativo sugerido como uma sugestão pronta para uso, seguido pelo motivo da sugestão quando ela estiver disponível.
@@ -337,7 +366,7 @@ Os recursos marcados como **(Acesso antecipado)** estão disponíveis mediante s
 - **Controles de Lista de Oportunidades** — Filtre e classifique oportunidades por URL, status com estrelas, prioridade ou recenticidade, salve exibições na URL para compartilhamento e exporte dados de sugestão para CSV.
 - **Controles de Fluxo de Trabalho de Sugestão** — Edite as sugestões geradas pela IA antes da implantação, ignore as sugestões individuais, ignore as oportunidades completas e restaure as oportunidades ignoradas quando elas se tornarem relevantes novamente.
 - **Histórico de Implantação** — Analise o histórico de implantação por data, diferencie implantações automáticas de alterações marcadas como implantadas manualmente e siga os links de solicitação de pull para correções baseadas em código.
-- **Integrações de marca e Slack** — Select e Adobe GenStudio oferecem uma marca para geração de conteúdo na marca e compartilham atualizações de otimização relevantes com um canal Slack configurado.
+- **Integrações de marca e Slack** — Selecione uma marca Adobe GenStudio para gerar conteúdo sobre a marca e compartilhe atualizações de otimização relevantes com um canal do Slack configurado.
 
 ## 6-19 de agosto de 2026
 
